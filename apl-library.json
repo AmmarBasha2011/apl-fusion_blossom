@@ -1,20 +1,20 @@
 {
-  "name": "fusion_blossom",
-  "package": "fusion_blossom",
-  "version": "1.0.0",
-  "title": "مكتبة fusion_blossom — مكتبة fusion_blossom للغة APL للغة APL",
-  "description": "مكتبة fusion_blossom للغة APL. كلمات عربية للغة APL تلف حزمة fusion_blossom.",
-  "entry": "fusion_blossom_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "fusion_blossom"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "fusion_blossom"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-fusion_blossom"
+ "name": "fusion_blossom",
+ "package": "fusion_blossom",
+ "version": "1.0.0",
+ "title": "مكتبة fusion_blossom للغة APL",
+ "description": "مكتبة fusion_blossom للغة APL. كلمات عربية للغة APL تلف حزمة fusion_blossom.",
+ "entry": "fusion_blossom_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "fusion_blossom"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "fusion_blossom"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-fusion_blossom"
 }
